@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Política de Privacidade do aplicativo Pit Simulator.">
+  <title>Política de Privacidade — Pit Simulator</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b1020;
+      --surface: #151d32;
+      --surface-raised: #1c2740;
+      --text: #f4f6fb;
+      --muted: #b5bfd2;
+      --accent: #25b7a5;
+      --warning: #f0ad4e;
+      --border: #2a3651;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(100% - 32px, 820px);
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+    header, section, .notice {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--surface);
+    }
+    header { padding: 30px; margin-bottom: 20px; }
+    section { padding: 24px 28px; margin: 16px 0; }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 6vw, 2.7rem); }
+    h2 { margin: 0 0 12px; font-size: 1.25rem; }
+    p { margin: 8px 0 0; }
+    ul { margin: 10px 0 0; padding-left: 24px; }
+    li + li { margin-top: 6px; }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .muted, footer { color: var(--muted); }
+    .notice {
+      margin: 0 0 20px;
+      padding: 16px 20px;
+      border-color: #72552a;
+      background: #2a2419;
+      color: #ffe0a6;
+    }
+    .notice strong { color: var(--warning); }
+    .meta { display: grid; gap: 6px; margin-top: 20px; }
+    a { color: #72dfd1; }
+    footer { padding: 20px 4px 0; font-size: .9rem; }
+    @media (max-width: 520px) {
+      main { width: min(100% - 20px, 820px); padding-top: 20px; }
+      header, section { padding: 22px 20px; border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Pit Simulator</p>
+      <h1>Política de Privacidade</h1>
+      <p class="muted">Como o aplicativo trata os dados usados no perfil local e na simulação.</p>
+      <div class="meta">
+        <div><strong>Responsável pelo app:</strong> Aldenir Luiz</div>
+        <div><strong>Contato de privacidade:</strong> <a href="mailto:aldenirluiz@outlook.com">aldenirluiz@outlook.com</a></div>
+        <div><strong>Última atualização:</strong> 26 de novembro de 2026</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Sobre o Pit Simulator</h2>
+      <p>O Pit Simulator oferece prática de negociação em um mercado simulado. Nesta versão, preços, livro de ofertas, negócios e execuções são gerados localmente pelo simulador. O aplicativo não consulta Yahoo Finance, B3 ou outro provedor de cotações.</p>
+      <p>Ordens, posições, saldos e resultados são fictícios. Não são enviados a corretoras nem movimentam dinheiro real. Os valores não representam cotações atuais, consultoria financeira ou recomendação de investimento.</p>
+    </section>
+
+    <section>
+      <h2>Dados mantidos no dispositivo</h2>
+      <p>Para operar o perfil local e manter o estado do simulador, o aplicativo armazena no espaço privado do app neste aparelho:</p>
+      <ul>
+        <li>nome, identificador aleatório e data de criação do perfil local;</li>
+        <li>saldo simulado, posições, ordens, execuções, notas de corretagem e histórico de patrimônio;</li>
+        <li>histórico local de notificações de execução, que pode incluir ativo, lado da operação, quantidade, preço, total, identificador da ordem e horário;</li>
+        <li>preferências do simulador e aparência.</li>
+      </ul>
+      <p>Esses dados não são enviados ao desenvolvedor nem sincronizados entre dispositivos. Esta versão não oferece login online, sincronização em nuvem, anúncios ou analytics.</p>
+    </section>
+
+    <section>
+      <h2>Rede e dados externos</h2>
+      <p>O aplicativo não possui permissão para acessar a internet e não envia dados a servidores próprios ou de terceiros. Ele pode consultar o estado da conectividade do aparelho para informar se há rede disponível na entrada do perfil; essa consulta não transmite os dados do perfil.</p>
+      <p>A opção de dados externos e Replay nas configurações representa uma ferramenta futura e permanece bloqueada. Ela não ativa coleta nem solicitações de rede.</p>
+    </section>
+
+    <section>
+      <h2>Notificações</h2>
+      <p>O histórico da seção Notificações é armazenado localmente e pode detalhar execuções simuladas. Abrir a seção marca os registros como lidos. Se o usuário autorizar a permissão do Android, o app também poderá exibir alertas locais do sistema sobre execuções. Esses alertas não enviam o perfil a um servidor.</p>
+    </section>
+
+    <section>
+      <h2>Uso, retenção e exclusão</h2>
+      <p>Os dados são usados para manter o perfil e apresentar a simulação. Eles permanecem no aparelho até que o perfil seja excluído nas configurações ou o aplicativo seja desinstalado. A exclusão do perfil remove os dados de simulação e notificações associados; algumas preferências gerais podem permanecer. Os dados do app não são incluídos nos backups e transferências do Android.</p>
+    </section>
+
+    <section>
+      <h2>Segurança</h2>
+      <p>Os dados do perfil ficam no armazenamento privado do aplicativo e contam com o isolamento fornecido pelo Android. Esta versão não mantém cópia em servidor.</p>
+    </section>
+
+    <section>
+      <h2>Alterações desta política</h2>
+      <p>Esta política será revisada antes de serem adicionados login, sincronização em nuvem, publicidade, analytics, provedores de dados externos ou qualquer nova coleta ou transmissão de dados.</p>
+    </section>
+
+    <section>
+      <h2>Contato</h2>
+      <p>Para dúvidas sobre privacidade ou dados locais, escreva para <a href="mailto:aldenirluiz@outlook.com">aldenirluiz@outlook.com</a>.</p>
+    </section>
+
+    <footer>
+      Esta página descreve o comportamento da versão atual do Pit Simulator. O conteúdo deve ser atualizado junto com mudanças no aplicativo e nas declarações de segurança de dados.
+    </footer>
+  </main>
+</body>
+</html>
